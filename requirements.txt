@@ -9,6 +9,7 @@ pycocotools==2.0.11
 scikit-image==0.26.0
 scikit-learn==1.9.1
 scipy==1.18.1
+segmentation-models-pytorch
 timm==1.0.31
 torch==2.6.0+cu124
 torchvision==0.21.0+cu124
